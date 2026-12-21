@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.deutschconnectcenter.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://www.deutschconnectcenter.com/</loc></url>
+  <url><loc>https://www.deutschconnectcenter.com/hoc-tai-dcc/</loc></url>
+  <url><loc>https://www.deutschconnectcenter.com/duong-sang-duc/</loc></url>
+  <url><loc>https://www.deutschconnectcenter.com/hoc-phi/</loc></url>
+  <url><loc>https://www.deutschconnectcenter.com/dat-lich-tu-van/</loc></url>
+  <url><loc>https://www.deutschconnectcenter.com/de/</loc></url>
+  <url><loc>https://www.deutschconnectcenter.com/de/hoc-tai-dcc/</loc></url>
+  <url><loc>https://www.deutschconnectcenter.com/de/duong-sang-duc/</loc></url>
+  <url><loc>https://www.deutschconnectcenter.com/de/hoc-phi/</loc></url>
+  <url><loc>https://www.deutschconnectcenter.com/de/dat-lich-tu-van/</loc></url>
+  <url><loc>https://www.deutschconnectcenter.com/doanh-nghiep-duc/</loc></url>
 </urlset>

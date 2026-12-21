@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "api/impressum.js": { "maxDuration": 30, "includeFiles": "lib/**" },
+    "api/doanh-nghiep.js": { "maxDuration": 15 }
+  }
+}
